@@ -1,0 +1,1 @@
+`gymunk` integrates [OpenAI Gym](https://gym.openai.com/) with [Chipmunk](https://chipmunk-physics.net/) via [`pymunk`](http://www.pymunk.org/). `gymunk` supports fast prototyping of 2D physics simulations that are made easily accessible via the `gym` API. 
